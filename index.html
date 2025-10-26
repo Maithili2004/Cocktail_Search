@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cocktail Search</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1 id="page-title">Cocktail Search</h1>
+  <div id="searchBar">
+    <input type="text" id="searchInput" maxlength="1" placeholder="Enter a letter" />
+    <button id="favoritesBtn">Favorites</button>
+  </div>
+  <div id="backBtnContainer" style="display:none;">
+    <button id="backBtn" class="back-btn">Back to Search</button>
+  </div>
+  <div id="cocktailGrid" class="cocktail-grid"></div>
+  <div id="favoritesGrid" class="cocktail-grid" style="display:none;"></div>
+
+  <!-- Modal -->
+  <div id="modal" class="modal-overlay">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <div id="modalBody" class="modal-body">
+        <img id="modal-image" src="" alt="Cocktail Image" />
+        <div class="modal-text">
+          <h2 id="modal-title"></h2>
+          <h3>Ingredients:</h3>
+          <ul id="modal-ingredients"></ul>
+          <h3>Instructions:</h3>
+          <p id="modal-instructions"></p>
+          <button id="add-to-favorites">Add to Favorites</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

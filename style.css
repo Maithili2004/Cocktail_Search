@@ -1,0 +1,144 @@
+ body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: #f5f5f5;
+    }
+    h1 {
+      text-align: center;
+    }
+    #searchBar {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    input[type="text"] {
+      padding: 8px;
+      width: 200px;
+      font-size: 16px;
+    }
+    button {
+      padding: 8px 16px;
+      font-size: 16px;
+      background-color: #000;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+    }
+    .cocktail-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    justify-content: start; /* This makes grid start from left */
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+    .cocktail-card {
+      background: #fff;
+      padding: 10px;
+      border-radius: 10px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      text-align: center;
+      cursor: pointer;
+    }
+    .cocktail-card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    /* Modal Styling */
+    /* Overlay */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Modal box */
+.modal-content {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  width: 80%;
+  max-width: 800px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Close button */
+.close-button {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Modal body layout: image left, text right */
+.modal-body {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+#modal-image {
+  width: 250px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.modal-text {
+  flex: 1;
+}
+
+#add-to-favorites {
+  background-color: black;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  width: 100%; 
+  margin-top: 20px;
+}
+
+.back-btn {
+  margin-bottom: 20px;
+  padding: 10px 90px;
+  background-color: #131517;
+  color: white;
+  border: none;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+
+/* Responsive for small screens */
+@media screen and (max-width: 768px) {
+  .modal-content {
+    width: 95vw;
+    max-width: 95vw;
+    padding: 10px;
+  }
+  .modal-body {
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+  #modal-image {
+    width: 80vw;
+    max-width: 300px;
+  }
+}
